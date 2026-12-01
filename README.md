@@ -1,3 +1,13 @@
+# 家庭用電與電動車智慧充電控制模擬（V4.0）
+
+[新版首頁](https://posen8745-cell.github.io/smart-home-power-lab/) · [進階配電研究 V3.1](https://posen8745-cell.github.io/smart-home-power-lab/advanced.html)
+
+研究問題：家庭用電增加時，能否透過動態調整充電功率降低尖峰負載，同時完成預定充電量？新版以高中電功率公式 P=VI（理想功率因數為1）、功率加總及條件判斷為核心。可操作八種家電、選擇假設容量及充電需求、比較24小時固定與智慧充電、匯出CSV。原 L1/L2 模型保留在 advanced.html。所有數據為假設，並非實測，不作電氣安全判定或真實充電設備控制。
+
+---
+
+以下為歷史版本說明。
+
 # 智慧家庭配電系統與電動車動態充電負載最佳化研究（V3.0）
 
 [研究首頁](https://posen8745-cell.github.io/smart-home-power-lab/) · [家庭用電助手 V2.1](https://posen8745-cell.github.io/smart-home-power-lab/planner.html) · [原版電學實驗室](https://posen8745-cell.github.io/smart-home-power-lab/lab.html)
