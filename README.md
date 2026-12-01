@@ -1,3 +1,11 @@
+# 既有透天住宅導入電動車動態負載管理之效益分析（V4.2）
+
+以既有三層透天住宅、一樓新增充電樁、全棟共用總開關為研究情境，透過高中物理電功率公式與程式模擬，比較固定功率充電與住宅端動態負載管理的尖峰負載、超限時段及充電完成率。此為效益分析，不宣稱發明智慧充電技術，亦不控制真實設備。車內手動限流模式尚未獨立實作。所有數據均為假設，實際安裝須由專業人員評估。
+
+[研究首頁](https://posen8745-cell.github.io/smart-home-power-lab/) · [進階配電研究](https://posen8745-cell.github.io/smart-home-power-lab/advanced.html)
+
+---
+
 # 家庭用電與電動車智慧充電控制模擬（V4.0）
 
 [新版首頁](https://posen8745-cell.github.io/smart-home-power-lab/) · [進階配電研究 V3.1](https://posen8745-cell.github.io/smart-home-power-lab/advanced.html)
